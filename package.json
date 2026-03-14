@@ -23,7 +23,7 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "@angular/core": "^20.0.2",
+    "@angular/core": "^20.3.18",
     "@babel/core": "^7.22.0",
     "@babel/generator": "^7.22.0",
     "@babel/parser": "^7.22.0",
