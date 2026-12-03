@@ -154,3 +154,11 @@ The obfuscator should now work without errors and provide significantly enhanced
 │       └── 📄 SwiftProcessor.swift
 
 ```
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
